@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DevHub - Ultimate Toolkit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>DevHub</h2>
+    <ul>
+        <li data-category="All">All</li>
+        <li data-category="Programming">Programming</li>
+        <li data-category="IDE">IDE</li>
+        <li data-category="Database">Database</li>
+        <li data-category="Web">Web</li>
+        <li data-category="DevOps">DevOps</li>
+        <li data-category="OS">OS</li>
+    </ul>
+    <button id="darkModeToggle">🌙 Dark</button>
+</div>
+
+<div class="main">
+    <div class="topbar">
+        <input type="text" id="searchInput" placeholder="Search tools...">
+    </div>
+
+    <div class="cards" id="toolsContainer"></div>
+</div>
+<div class="description-box" id="aboutBox">
+
+    
+    <span class="close-btn"
+          onclick="document.getElementById('aboutBox').style.display='none'">
+          ✖
+    </span>
+
+    <h2>About DevHub</h2>
+<h3>🎯 Our Mission</h3>
+<p>
+    Our mission is to simplify the journey of Computer Science and IT students by providing all essential development tools in one organized platform. 
+    Instead of searching multiple websites, students can access everything from one place.
+</p>
+
+<h3>⚖ Legal & Disclaimer</h3>
+<p>
+    DevHub does not host, modify, or distribute any software. 
+    All tools listed here belong to their respective owners and organizations.
+    Download links redirect users to official websites only.
+</p>
+    <p>
+        DevHub is a centralized platform for Computer Science and IT students.
+        Here you can find Programming, Database, Development, AI, DevOps and OS tools in one place.
+    </p>
+    <p>
+        All tools listed on this website are official software products. We do not create, modify, or distribute these tools.
+        All download links redirect to their respective official websites.
+    </p>
+    <h3>📌 Project Information</h3>
+<p>
+    Project Type: Educational Project <br>
+    Category: CS/IT Development Tools Directory <br>
+    Version: 1.0 Last Updated: 2026 <br>
+   
+</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
